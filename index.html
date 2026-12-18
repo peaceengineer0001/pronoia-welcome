@@ -241,6 +241,7 @@ footer a:hover{color:var(--ink)}
   <a class="logo" href="#hero">PRONOIA<b>.CAPITAL</b></a>
   <div class="links">
     <a href="#fleet">Regenerators</a><a href="#philosophy">Philosophy</a><a href="#energicell">EnergiCell</a><a href="#realms">12 Realms</a><a href="#roles">Join</a>
+    <a href="https://pronoia.capital/home" data-cta="enter-site">Enter site</a>
     <a class="btn gold" href="https://app.pronoia.capital" data-cta="nav">Data Room</a>
   </div>
 </nav>
@@ -535,6 +536,7 @@ footer a:hover{color:var(--ink)}
       <a class="btn gold" href="https://app.pronoia.capital" data-cta="final">Enter the Data Room</a>
       <a class="btn ghost" href="https://pronoia.courses">Start learning</a>
       <a class="btn ghost" href="https://pronoia.city">Visit Pronoia City</a>
+      <a class="btn ghost" href="https://pronoia.capital/home">Explore the Pronoia Capital site</a>
     </div>
   </div>
 </section>
@@ -697,6 +699,10 @@ window.__selectRegen=k=>{start();v.select(k);document.getElementById('fleet').sc
  const g=document.getElementById('gallery');g.innerHTML=G.map(([k,n,c])=>`<figure data-k="${k}"><img src="assets/img/regen/${k}.jpg" alt="${n} Regenerator delivering, concept render" loading="lazy"><figcaption><b style="color:${C[k]}">${n} Regenerator</b>${c}</figcaption></figure>`).join('');
  g.addEventListener('click',e=>{const f=e.target.closest('figure');if(f&&window.__selectRegen)window.__selectRegen(f.dataset.k)});
  const f2=document.getElementById('film2'),pb=document.getElementById('play2');pb.addEventListener('click',()=>{const hv=document.getElementById('herovid');if(hv&&!hv.muted){hv.muted=true}f2.play();pb.style.display='none'});f2.addEventListener('play',()=>pb.style.display='none');f2.addEventListener('ended',()=>pb.style.display='')}
+</script>
+<script>
+{// When shown inside the pronoia.capital welcome frame, open outside links in the whole window
+ document.querySelectorAll('a[href^="http"]').forEach(a=>{if(!a.target)a.target='_top'})}
 </script>
 </body>
 </html>
