@@ -4,163 +4,30 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pronoia Capital Intelligence</title>
-<meta name="claude:search" content="Website for a research house that publishes due diligence and special reports on regenerative technologies for investors. Visitors see a regenerative philosophy of capital, a sample verdict card, technology and business readiness scales, and leading technologies in twelve resource realms, then request a subscription. Deep green and white with photographic report covers.">
-<meta name="description" content="Due diligence and special reports on regenerative technologies, for family offices, private equity, venture capital, accelerators and incubators.">
+<meta name="claude:search" content="Capital intelligence for smart investors. Due diligence and special reports on regenerative technologies in all 12 resource realms. One page of a research house website on regenerative technologies for investors, in deep green, white and gold with a 3D animated hero.">
+<meta name="description" content="Capital intelligence for smart investors. Due diligence and special reports on regenerative technologies in all 12 resource realms.">
 <meta property="og:title" content="Pronoia Capital Intelligence">
-<meta property="og:description" content="Capital intelligence for smart investors. Due diligence and special reports on regenerative technologies, in every sector.">
-<meta property="og:image" content="assets/img/glasshouses.jpg">
+<meta property="og:description" content="Capital intelligence for smart investors. Due diligence and special reports on regenerative technologies in all 12 resource realms.">
+<meta property="og:image" content="assets/img/hero/home.jpg">
 <link rel="stylesheet" href="assets/fonts/fonts.css">
-<style>
-:root{color-scheme:light;--pine:#06312e;--deep:#04211f;--ink:#0c1f1e;--soft:#47605d;--line:#cfdcd9;--mint:#dff3ec;--gold:#f5b942;--white:#fff;--pale:#c4dcd6}
-*{box-sizing:border-box;min-width:0;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{background:var(--white);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
-img{max-width:100%;display:block}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:300;line-height:1.06;letter-spacing:-.012em;text-wrap:balance}
-h1{font-size:clamp(42px,5.4vw,76px)}
-h2{font-size:clamp(32px,4vw,52px);max-width:20ch}
-h3{font-size:25px;line-height:1.15}
-.band{padding:clamp(56px,8vw,112px) max(5vw,18px)}
-.in{max-width:1240px;margin:0 auto}
-.lead{font-size:19px;color:var(--soft);max-width:60ch;margin-top:18px}
-.dark{background:var(--pine);color:var(--white)}
-.dark .lead,.dark .soft{color:var(--pale)}
-.soft{color:var(--soft)}
-.small{font-size:14px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 24px;border-radius:6px;background:var(--gold);color:#201500;font-weight:600;text-decoration:none;transition:background .2s}
-.btn:hover{background:#ffcb61}
-.btn.line{background:none;color:inherit;border:1px solid currentColor}
-.btn.line:hover{background:rgba(255,255,255,.12)}
-.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-
-header{position:sticky;top:0;z-index:9;background:var(--pine);color:var(--white);padding:0 max(5vw,18px)}
-header .in{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px}
-.mark{text-decoration:none;font-family:Fraunces,Georgia,serif;font-size:21px;line-height:1.1;white-space:nowrap}
-.mark span{color:var(--gold)}
-nav{display:flex;align-items:center;gap:26px;font-size:15px}
-nav a{text-decoration:none;white-space:nowrap}
-nav a:not(.btn):hover{text-decoration:underline;text-underline-offset:5px}
-nav .btn{min-height:44px;padding:8px 18px}
-
-#top{padding-top:clamp(36px,5vw,72px);padding-bottom:0;overflow:hidden}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center}
-.hero .copy{padding-bottom:clamp(40px,6vw,88px)}
-.covers{position:relative;height:clamp(400px,46vw,620px);align-self:end}
-.cover{position:absolute;width:52%;aspect-ratio:3/4;border-radius:3px;overflow:hidden;color:#fff;box-shadow:0 26px 50px -14px rgba(0,0,0,.6);background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(14px,1.7vw,24px)}
-.cover:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,33,31,.78) 0,rgba(4,33,31,.12) 42%,rgba(4,33,31,.88) 100%)}
-.cover>*{position:relative}
-.cover p{font-size:13px;line-height:1.3}
-.cover b{font-family:Fraunces,Georgia,serif;font-weight:300;font-size:clamp(20px,2.25vw,32px);line-height:1.08}
-.cover:nth-child(1){left:1%;top:5%;width:47%;transform:rotate(-4deg)}
-.cover:nth-child(2){right:1%;top:5%;width:47%;transform:rotate(4deg)}
-.cover:nth-child(-n+2){justify-content:flex-start;gap:10px}
-.cover:nth-child(3){left:26%;top:35%;width:48%}
-
-.offers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:48px;border-top:2px solid var(--ink)}
-.offers div{padding:24px 24px 0 0}
-.offers div+div{padding-left:24px;border-left:1px solid var(--line)}
-.offers p{margin-top:12px;color:var(--soft);font-size:16px}
-
-#report{background:var(--mint)}
-.report{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);margin-top:44px;align-items:start}
-.card{background:#fff;border-radius:4px;padding:clamp(22px,3vw,38px);box-shadow:0 22px 50px -26px rgba(4,33,31,.5)}
-.card .top{display:flex;justify-content:space-between;gap:20px;border-bottom:2px solid var(--ink);padding-bottom:18px}
-.verdict{text-align:right;flex:none}
-.verdict strong{display:block;font-family:Fraunces,Georgia,serif;font-weight:300;font-size:44px;line-height:1}
-.trl{display:grid;grid-template-columns:repeat(9,1fr);gap:4px;margin:22px 0 8px}
-.trl i{height:30px;background:var(--mint);font-style:normal;font-size:13px;display:grid;place-items:center;color:var(--soft)}
-.trl i.on{background:var(--pine);color:#fff}
-.trl i.now{background:var(--gold);color:#201500;font-weight:700}
-.dims{margin-top:22px}
-.dims button{display:grid;grid-template-columns:8.5em 1fr 2em;gap:12px;align-items:center;width:100%;min-height:44px;padding:4px 8px;border:0;border-radius:4px;background:none;font:inherit;font-size:16px;text-align:left;color:inherit;cursor:pointer}
-.dims button:hover{background:#f1f8f5}
-.dims button[aria-pressed=true]{background:var(--mint);font-weight:600}
-.dims span{height:10px;background:#e4edeb;border-radius:2px;overflow:hidden}
-.dims span i{display:block;height:100%;background:var(--pine)}
-.dims em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
-.risks{padding-left:20px;margin-top:8px;font-size:16px}
-.card h4{margin-top:24px;font-size:16px}
-.why{position:sticky;top:104px}
-.why h3{font-size:34px}
-.why p{margin-top:14px;font-size:18px}
-.calls{display:grid;grid-template-columns:7em 1fr;gap:10px 16px;margin-top:36px;padding-top:24px;border-top:1px solid #a9c9bf}
-.calls dt{font-weight:600}.calls dd{color:var(--soft)}
-
-.std{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,88px);margin-top:52px}
-.std h3{margin-bottom:18px}
-.std ul{list-style:none;padding:0}
-.std li{padding:16px 0;border-top:1px solid rgba(255,255,255,.22)}
-.std li b{display:block;font-size:18px}
-.std li span{color:var(--pale)}
-.rule{margin-top:56px;background:var(--gold);color:#201500;padding:clamp(24px,3.4vw,44px);font-family:Fraunces,Georgia,serif;font-weight:300;font-size:clamp(23px,2.7vw,36px);line-height:1.22;border-radius:4px}
-
-.sectors{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(28px,4vw,60px);margin-top:44px}
-.list{display:grid;grid-template-columns:1fr 1fr;align-content:start;border-top:2px solid var(--ink)}
-.list button{min-height:62px;border:0;border-bottom:1px solid var(--line);background:none;font:300 22px/1.1 Fraunces,Georgia,serif;text-align:left;padding:8px 10px;cursor:pointer;color:var(--ink)}
-.list button:hover{background:var(--mint)}
-.list button[aria-pressed=true]{background:var(--pine);color:#fff}
-.sector{background:var(--pine);color:#fff;border-radius:4px;overflow:hidden}
-.sector .pic{height:200px;background-size:cover;background-position:center}
-.sector .txt{padding:clamp(22px,3vw,36px)}
-.sector h3{font-size:34px}
-.sector h4{margin-top:22px;font-size:16px;color:var(--gold)}
-.sector p{margin-top:6px;color:#e8f3f0}
-
-.who{margin-top:44px;border-top:2px solid var(--ink)}
-.who div{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr) minmax(0,1.2fr);gap:28px;padding:24px 0;border-bottom:1px solid var(--line);align-items:baseline}
-.who .hd{padding:12px 0;font-weight:600;font-size:15px}
-.who h3{font-size:27px}
-
-#interests{background:var(--mint)}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px)}
-.two p+p{margin-top:16px}
-#subscribe{background:linear-gradient(90deg,rgba(4,33,31,.94) 0,rgba(4,33,31,.72) 60%,rgba(4,33,31,.35)),url(assets/img/glasshouses.jpg) center/cover;color:#fff}
-#subscribe .lead{color:#e3efec}
-footer{background:var(--deep);color:var(--pale);padding:48px max(5vw,18px);font-size:14px}
-footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px 32px;margin-bottom:26px;color:#fff}
-footer .row div{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
-footer p{max-width:110ch}
-@media(max-width:1000px){nav a:not(.btn){display:none}.offers{grid-template-columns:1fr 1fr}.offers div:nth-child(3){padding-left:0;border-left:0}.offers div{padding-bottom:12px}}
-@media(max-width:820px){.hero,.report,.std,.sectors,.two{grid-template-columns:minmax(0,1fr)}.hero .copy{padding-bottom:0}.covers{height:min(104vw,600px)}.why{position:static}.who div{grid-template-columns:minmax(0,1fr);gap:6px}.who .hd{display:none}.sectors .sector{order:-1}}
-@media(max-width:520px){.offers{grid-template-columns:1fr}.offers div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}.offers div{padding-right:0;padding-bottom:22px}.mark{font-size:18px}nav .btn{padding:8px 14px}.dims button{grid-template-columns:7.4em 1fr 1.6em;gap:8px}.verdict strong{font-size:36px}.list button{font-size:19px}}
-.say{font:300 clamp(23px,2.4vw,32px)/1.28 Fraunces,Georgia,serif}
-.shift{margin-top:52px;border-top:1px solid rgba(255,255,255,.4)}
-.shift>div{display:grid;grid-template-columns:minmax(0,.55fr) minmax(0,1fr) minmax(0,1.4fr);gap:28px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.2);align-items:baseline}
-.shift .hd{font-size:15px;padding:12px 0}.shift span{color:var(--pale)}.shift b{font-weight:600}
-.shift em{font:300 25px/1.25 Fraunces,Georgia,serif;color:var(--gold)}
-.prin{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:48px}.prin p{margin-top:10px;color:var(--pale)}
-.scales{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);margin-top:44px}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;align-items:end;height:210px;margin-top:20px}
-.steps i{font:300 30px/1 Fraunces,Georgia,serif;padding:14px;background:var(--pine);color:#fff}.g .steps i{background:var(--gold);color:#201500}
-.legend{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:14px;font-size:15px;color:var(--soft)}.legend b{display:block;color:var(--ink)}
-.sector .tech{font:300 26px/1.2 Fraunces,Georgia,serif;color:#fff}
-.trl[hidden]{display:none}.trl.s{margin:18px 0 0}.trl.s i{height:12px;background:rgba(255,255,255,.18)}.trl.s i.on{background:var(--gold)}.trl.s i.claim{background:none;box-shadow:inset 0 0 0 2px var(--gold)}
-video{display:block;width:100%;aspect-ratio:16/9;margin-top:52px;border-radius:4px;background:#04211f}
-@media(max-width:820px){.shift>div,.prin,.scales{grid-template-columns:minmax(0,1fr)}.shift>div{gap:6px}.shift .hd{display:none}.prin{gap:26px}.sectors .list{order:0}.sectors .sector{order:1!important}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-</style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <header><div class="in">
-  <a class="mark" href="#top">Pronoia <span>Capital Intelligence</span></a>
-  <nav aria-label="Main"><a href="#reports">Reports</a><a href="#philosophy">Philosophy</a><a href="#report">Inside a report</a><a href="#readiness">Readiness</a><a href="#sectors">12 realms</a><a href="#who">Who we serve</a><a class="btn" href="https://app.pronoia.capital/?interest=intelligence" data-cta="nav">Subscribe</a></nav>
+  <a class="mark" href="index.html">Pronoia <span>Capital Intelligence</span></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main"><a href="reports.html">Reports</a><a href="philosophy.html">Philosophy</a><a href="readiness.html">Readiness</a><a href="realms.html">12 realms</a><a href="clients.html">Who we serve</a><a href="about.html">About</a><a class="btn" href="https://app.pronoia.capital/?interest=intelligence" data-cta="nav">Subscribe</a></nav>
 </div></header>
 
 <main>
-<section id="top" class="band dark"><div class="in hero">
-  <div class="copy">
+<section class="hero home">
+  <div class="in"><div class="copy">
     <h1>Capital intelligence for smart investors</h1>
     <p class="lead">Due diligence and special reports on regenerative technologies, in all 12 resource realms. We don't provide the capital. We inform it, so more of it goes to technology that works and leaves land, water and communities better off.</p>
-    <div class="acts"><a class="btn" href="https://app.pronoia.capital/?interest=intelligence" data-cta="hero">Request a subscription</a><a class="btn line" href="#report">See inside a report</a></div>
-  </div>
-  <div class="covers" role="img" aria-label="Three report cover concepts: closed-loop growing, zero-discharge desalination and atmospheric water">
-    <div class="cover" style="background-image:url(assets/img/tomatoes.jpg)"><p>Special report<br>Food</p><b>Closed-loop growing</b></div>
-    <div class="cover" style="background-image:url(assets/img/salt_flakes.jpg)"><p>Special report<br>Water</p><b>Zero-discharge desalination</b></div>
-    <div class="cover" style="background-image:url(assets/img/ocean_sunrise.jpg)"><p>Pronoia Capital Intelligence<br>Due diligence report</p><div><b>Water from air: what is proven, and what it costs</b><p style="margin-top:12px">Cover concept</p></div></div>
-  </div>
-</div></section>
+    <div class="acts"><a class="btn" href="https://app.pronoia.capital/?interest=intelligence">Request a subscription</a><a class="btn line" href="reports.html">See inside a report</a></div>
+  </div></div>
+  <video autoplay muted loop playsinline preload="auto" poster="assets/img/hero/home.jpg" aria-label="3D animation: gold streams of capital fall through five gates, safety, evidence, regulation, IP and title, and independence. Some is turned away. The rest turns green, feeds twelve realms and rises again."><source src="assets/video/hero-home-720p.mp4" type="video/mp4" media="(max-width:820px)"><source src="assets/video/hero-home.mp4" type="video/mp4"></video><button class="pause" type="button" aria-label="Pause animation"></button>
+</section>
 
 <section id="reports" class="band"><div class="in">
   <h2>Four ways to put better evidence behind a decision</h2>
@@ -170,108 +37,21 @@ video{display:block;width:100%;aspect-ratio:16/9;margin-top:52px;border-radius:4
     <div><h3>Subscription</h3><p>A standing research partner for your fund. Reports, sector updates and a watch on the technologies already in your portfolio.</p></div>
     <div><h3>Briefings</h3><p>Sessions that teach your partners, investment committee or cohort how regenerative technology creates value, and how to test a claim.</p></div>
   </div>
+<a class="more" href="reports.html">See what a report looks like</a></div></section>
+
+<section class="band dark"><div class="in two">
+  <h2>Capital can do more than avoid harm. It can regenerate.</h2>
+  <div><p class="say">Pronoia is the quiet certainty that the universe is conspiring in your favour. We teach capital to do the same, for communities.</p><a class="more" href="philosophy.html">Read the Regenerative Capital Philosophy</a></div>
 </div></section>
 
-<section id="philosophy" class="band dark"><div class="in">
-  <div class="two">
-    <h2>A new Regenerative Capital Philosophy</h2>
-    <div><p class="say">Pronoia is the quiet certainty that the universe is conspiring in your favour. We teach capital to do the same, for communities.</p></div>
-  </div>
-  <div class="shift">
-    <div class="hd"><span></span><span>Extractive capital asks</span><span>Regenerative capital asks</span></div>
-    <div><b>Return</b><span>How much can we take out, and how soon?</span><em>What keeps producing after we have been paid?</em></div>
-    <div><b>Risk</b><span>What could cost us money?</span><em>What could harm the people, land and water it depends on?</em></div>
-    <div><b>Technology</b><span>Is the story exciting?</span><em>Is it ready, is the business ready, and who has checked?</em></div>
-    <div><b>Ownership</b><span>Who controls the exit?</span><em>Who holds the value in twenty years?</em></div>
-  </div>
-  <div class="prin">
-    <div><h3>Durability over extraction</h3><p>Every investment is measured by what it sustains as well as what it returns.</p></div>
-    <div><h3>Vertical integration</h3><p>When the watershed funds the school and the school trains the stewards, the whole system compounds.</p></div>
-    <div><h3>Community sovereignty</h3><p>Communities own the upside, and progress is measured in human flourishing.</p></div>
+<section class="band"><div class="in">
+  <h2>See how we work</h2>
+  <div class="tiles">
+    <a href="readiness.html" style="background-image:url(assets/img/hero/readiness-tile.jpg)"><h3>Two readiness scales</h3><p>We test the technology and the business behind it.</p></a>
+    <a href="realms.html" style="background-image:url(assets/img/greenhouse.jpg)"><h3>12 resource realms</h3><p>The leading technology in each, and how ready it is.</p></a>
+    <a href="clients.html" style="background-image:url(assets/img/earth_night.jpg)"><h3>Who we serve</h3><p>Family offices, funds, accelerators and incubators.</p></a>
   </div>
 </div></section>
-
-<section id="report" class="band"><div class="in">
-  <h2>Every report opens with a verdict you can act on</h2>
-  <p class="lead">The first page carries the decision. The pages behind it carry the proof. Choose any of the six dimensions to see the question it answers.</p>
-  <div class="report">
-    <div class="card">
-      <div class="top"><div><h3>Containerised sorbent water harvester</h3><p class="soft small" style="margin-top:8px">Sample card. The technology and scores are illustrative.</p></div><div class="verdict"><span class="small soft">Verdict</span><strong>Pilot</strong></div></div>
-      <div class="trl" id="trl" role="img" aria-label="Technology readiness level 6 of 9"></div>
-      <p class="small soft">Technology readiness level 6 of 9. Evidence: partner-reported.</p>
-      <div class="trl" id="brl" role="img" aria-label="Business readiness level 4 of 9"></div>
-      <p class="small soft">Business readiness level 4 of 9. First pilot customer signed.</p>
-      <div class="dims" id="dims"></div>
-      <h4>Top three risks</h4>
-      <ol class="risks"><li>Yield falls sharply in dry, cold air</li><li>Sorbent replacement cost is not yet proven over time</li><li>No independent water-quality data from a full season</li></ol>
-    </div>
-    <div class="why">
-      <div aria-live="polite"><h3 id="dt"></h3><p id="dq"></p><p id="dg" class="soft"></p></div>
-      <dl class="calls"><dt>Deploy</dt><dd>Proven and ready to use at scale</dd><dt>Pilot</dt><dd>Worth a measured field trial first</dd><dt>Develop</dt><dd>Promising, with engineering still to do</dd><dt>Watch</dt><dd>Not enough evidence yet to act on</dd></dl>
-    </div>
-  </div>
-</div></section>
-
-<section id="readiness" class="band"><div class="in">
-  <h2>A technology has to be ready. So does the business.</h2>
-  <p class="lead">Great science fails without a business behind it, and a good business fails on science that isn't ready. Our reports place every technology on both scales.</p>
-  <div class="scales">
-    <div><h3>Technology readiness: does it work?</h3><div class="steps"><i style="height:34%">1–3</i><i style="height:66%">4–6</i><i style="height:100%">7–9</i></div>
-      <div class="legend"><p><b>Concept</b>Principles shown in the lab</p><p><b>Prototype</b>Validated, then shown in real conditions</p><p><b>Proven</b>Qualified and working in the field</p></div></div>
-    <div class="g"><h3>Business readiness: can it reach people?</h3><div class="steps"><i style="height:34%">1–3</i><i style="height:66%">4–6</i><i style="height:100%">7–9</i></div>
-      <div class="legend"><p><b>Need</b>A real problem, a customer and a first model</p><p><b>Traction</b>Pilots, partners and first paying customers</p><p><b>Scale</b>Repeatable sales, supply and a sound company</p></div></div>
-  </div>
-</div></section>
-
-<section id="standard" class="band dark"><div class="in">
-  <h2>Our goal is to be the gold standard for regenerative technology research</h2>
-  <p class="lead">Trust has to be earned report by report. These are the rules every one of ours follows.</p>
-  <div class="std">
-    <div><h3>Five gates before any score</h3><ul>
-      <li><b>Safety</b><span>Hazards to people are found and addressed first.</span></li>
-      <li><b>Evidence</b><span>There is something to test, and we have seen it.</span></li>
-      <li><b>Regulation</b><span>The route to permits and approvals is known.</span></li>
-      <li><b>IP and title</b><span>The people selling it have the right to.</span></li>
-      <li><b>Independence</b><span>Every interest we hold is written down and disclosed.</span></li></ul></div>
-    <div><h3>Four labels on every claim</h3><ul>
-      <li><b>Independently verified</b><span>Measured by a party with no stake in the result.</span></li>
-      <li><b>Proven components</b><span>Each part is established. The combination is new.</span></li>
-      <li><b>Partner-reported</b><span>The figure comes from the technology's owner.</span></li>
-      <li><b>Self-assessed</b><span>The rating is our own, and we say so.</span></li></ul></div>
-  </div>
-  <p class="rule">Extraordinary energy claims are rated no higher than readiness level 4 until every input and output has been independently measured. When the answer is “we don't know yet”, that is what we print.</p>
-</div></section>
-
-<section id="sectors" class="band"><div class="in">
-  <h2>The leading technologies in all 12 resource realms</h2>
-  <p class="lead">Choose a realm to see the technology leading it, how ready it is and who says so, and the question investors most need answered.</p>
-  <div class="sectors">
-    <div class="list" id="list"></div>
-    <article class="sector" aria-live="polite"><div class="pic" id="sp"></div><div class="txt"><h3 id="sn"></h3><h4>Leading technology</h4><p class="tech" id="st"></p><p id="sd"></p><div class="trl s" id="sr" aria-hidden="true"></div><p class="small" id="sl"></p><h4>The question behind the investment</h4><p id="sq"></p><h4>Also in this realm</h4><p id="sx"></p><p style="margin-top:24px"><a class="btn" id="sb"></a></p></div></article>
-  </div>
-</div></section>
-
-<section id="who" class="band" style="padding-top:0"><div class="in">
-  <h2>Built for the people who decide where capital goes</h2>
-  <div class="who">
-    <div class="hd"><span>Who</span><span>The decision in front of you</span><span>What we bring to it</span></div>
-    <div><h3>Family offices</h3><p>Whether an opportunity fits a view that spans generations.</p><p class="soft">Plain-language verdicts, lifecycle economics and the effect on land, water and people.</p></div>
-    <div><h3>Private equity funds</h3><p>Whether the technology inside a target will hold up after the deal closes.</p><p class="soft">Technical due diligence, a comparison with alternatives and the risks to price in.</p></div>
-    <div><h3>Venture capital funds</h3><p>Whether a frontier claim is real, and how far it is from market.</p><p class="soft">A readiness level, the evidence behind it and the next test that would change our mind.</p></div>
-    <div><h3>Accelerators</h3><p>Which founders to back, and what each needs to prove next.</p><p class="soft">Assessments across a cohort and a clear next milestone for each team.</p></div>
-    <div><h3>Business incubators</h3><p>Which regenerative sectors suit your region and its founders.</p><p class="soft">Special reports by sector, plus briefings for mentors and founders.</p></div>
-  </div>
-</div></section>
-
-<section id="interests" class="band"><div class="in two">
-  <h2>We also build. Here is how we keep that separate.</h2>
-  <div>
-    <p>Pronoia Capital Intelligence is part of Peace Engineers, which develops regenerative technology of its own. Peace Engineers holds regional manufacturing and distribution rights to the ENG8 EnergiCell, develops Inductive Pulse Charging, and is building the Regenerators and ReGen Hubs.</p>
-    <p>If a report covers any of these, or a competitor to them, the interest is disclosed in the report and a specialist from outside the firm leads the scoring.</p>
-    <p>Several of the leading technologies listed above are ours or our partners'. <a href="mission.html">See what Peace Engineers is building</a></p>
-  </div>
-</div>
-<div class="in"><video controls playsinline preload="none" poster="assets/img/poster.jpg" aria-label="Pronoia welcome film, 96 seconds"><source src="assets/video/pronoia-welcome-720p.mp4" type="video/mp4" media="(max-width: 900px)"><source src="assets/video/pronoia-welcome-1080p.mp4" type="video/mp4"></video><p class="soft small" style="margin-top:12px">The Pronoia welcome film, from Peace Engineers.</p></div></section>
 
 <section id="subscribe" class="band"><div class="in">
   <h2>Put intelligence ahead of your next investment</h2>
@@ -281,45 +61,10 @@ video{display:block;width:100%;aspect-ratio:16/9;margin-top:52px;border-radius:4
 </main>
 
 <footer><div class="in">
-  <div class="row"><span class="mark">Pronoia <span>Capital Intelligence</span></span><div><a href="https://pronoia.city">Pronoia City</a><a href="https://pronoia.courses">Pronoia Courses</a><a href="mission.html">Peace Engineers projects</a><a href="https://app.pronoia.capital">Data Room</a></div></div>
+  <div class="row"><span class="mark">Pronoia <span>Capital Intelligence</span></span><div><a href="reports.html">Reports</a><a href="philosophy.html">Philosophy</a><a href="readiness.html">Readiness</a><a href="realms.html">12 realms</a><a href="clients.html">Who we serve</a><a href="about.html">About</a><a href="https://pronoia.city">Pronoia City</a><a href="https://pronoia.courses">Pronoia Courses</a><a href="mission.html">Peace Engineers projects</a><a href="https://app.pronoia.capital">Data Room</a></div></div>
   <p>Pronoia Capital Intelligence publishes research on technologies. Nothing on this site is investment, legal or tax advice, a recommendation to buy or sell any security, or an offer or solicitation of any security. Readiness levels and verdicts describe a technology at the date of the report and can change as new evidence arrives. Investors should make their own decisions with their own advisers.</p>
 </div></footer>
 
-<script>
-{
-const $=i=>document.getElementById(i);
-const D=[
- ['Maturity',6,'How ready is it, really?','We place it on the 1 to 9 readiness scale and show the test, site or dataset that supports the number.'],
- ['Comparison',5,'Is there a better option?','We set its performance against the best credible alternatives, including the unglamorous ones already on the market.'],
- ['Economics',4,'What will it cost over its whole life?','Purchase, installation, energy, maintenance, replacement and payback, with the assumptions laid out so you can change them.'],
- ['Regeneration',8,'What does it do to land, water and air?','We look at what it restores as well as what it avoids, across all twelve realms.'],
- ['Human impact',8,'What does it mean for the people around it?','Health, livelihoods, safety and who has a say in how it is used.'],
- ['Value flow',7,'Who benefits, and does the value stay?','We trace where the money and benefits go, and whether they recirculate in the community that hosts the technology.']];
-const S=[
- ['Energy','earth_night','ENG8 EnergiCell','Air in; clean heat and electricity out, through low-energy nuclear reactions with no combustion.',8,'ENG8 reports level 7 to 8. Our own rating waits for independent measurement, expected February 2027.','Has every input and output been metered, by someone with no stake in the result?','Run-of-river hydro, a containerised microgrid, the 9 kW Energy Regenerator and Inductive Pulse Charging.',1],
- ['Water','ocean_sunrise','Atmospheric water generation','Condensing and sorbent units that draw clean water from humid air.',7,'Level 9 for commercial units, 6 to 7 for sorbent systems.','What does a litre cost in the climate where it will actually run?','Zero-discharge desalination, greywater recycling and remediation wetlands.'],
- ['Food','tomatoes','ReGen Hub food system','Greenhouse, aquaponics, microgreens, poultry and food drying, run as one system.',6,'Level 9 for the components, 6 as an integrated hub.','Does the yield still pay once energy and labour are counted in full?','Basalt rock-dust soil restoration and controlled-environment biodomes.'],
- ['Health','glasshouses','E-Totem community pillar','An emergency-services node that also provides clean water and power.',4,'Level 4. The first installation comes next.','Which claims rest on clinical evidence, and which are still research?','The Health Regenerator Lab and regenerative-medicine research partnerships.'],
- ['Shelter','shelter','Movable geodesic dome homes','Two-bedroom dome lodging on a movable platform.',6,'Level 9 for the domes, 5 to 6 for the movable platform.','Does it meet code, and who will insure and finance it?','Basalt fibre rebar and a nanomaterial concrete additive awaiting ASTM tests.'],
- ['Waste','salt_flakes','Plastics and tyres to hydrogen and power','Partner conversion technology designed to run at megawatt scale.',7,'Level 7, reported by the owner. A reference-site visit comes next.','Is the feedstock secured, and what happens to what is left over?','Composting, biochar and remediation of contaminated land.',1],
- ['Education','greenhouse','Pronoia Courses and Situk.Institute','Live courses in regenerative engineering, with a Tlingit language companion.',7,'Level 6 to 7. The platform is live.','Do graduates get hired into the work they trained for?','Hub residencies and open-source build guides.'],
- ['Communication','mesh','Four-tier community mesh','A network linking homes and regional relays without relying on one carrier.',5,'Level 9 for the hardware, 5 as an integrated network. A Yakutat pilot comes next.','Does it keep working when the grid or the main carrier fails?','RF wave-network partner technology and E-Totem relay nodes.'],
- ['Transportation','ocean_sunrise','EnergiCell marine power','Electric power modules and basalt-hulled explorer vessels from GOH.yachts.',0,'Design and partner stage. The engineering report is complete.','Can it win class approval on the timeline in the plan?','An autonomous road-to-rail chassis and repowering of diesel fishing and ferry fleets.'],
- ['Manufacturing','container','Royal Forge basalt fibre','Local quarry basalt turned into fibre, roving and rust-free rebar.',5,'Level 9 across the industry, 4 to 5 for our local supply chain.','Does unit cost hold up between the pilot line and full production?','The ReGen Hub Maker Space and containerised module fabrication.'],
- ['Economics','coin','Peace Efficiency and Community Vitality indexes','A way to score a site on human flourishing as well as dollars.',0,'Defined. Field calibration comes next, so it has no level yet.','Can the impact be audited as rigorously as the return?','A sovereign wallet and community development finance for Southeast Alaska.'],
- ['Governance','mandala','Peace Protocols and Agentic Business OS','A published governance framework and software that helps communities run their own enterprises.',6,'Framework published. Software at level 4 to 6.','Who is accountable when an automated decision goes wrong?','The Peace Protocol Treaty, OpenSource.Town and a DAO constitution.']];
-const N=[1,2,3,4,5,6,7,8,9],strip=(id,v)=>$(id).innerHTML=N.map(n=>`<i class="${n<v?'on':n===v?'now':''}">${n}</i>`).join('');
-strip('trl',6);strip('brl',4);
-$('dims').innerHTML=D.map((d,i)=>`<button type="button" data-i="${i}" aria-pressed="false">${d[0]}<span><i style="width:${d[1]*10}%"></i></span><em>${d[1]}</em></button>`).join('');
-$('list').innerHTML=S.map((s,i)=>`<button type="button" data-i="${i}" aria-pressed="false">${s[0]}</button>`).join('');
-const press=(box,i)=>[...box.children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
-const dim=i=>{press($('dims'),i);$('dt').textContent=D[i][0];$('dq').textContent=D[i][2];$('dg').textContent=D[i][3]};
-const sec=i=>{press($('list'),i);$('sn').textContent=S[i][0];$('sp').style.backgroundImage=`url(assets/img/${S[i][1]}.jpg)`;const [n,,t,d,l,by,q,also,claim]=S[i];$('st').textContent=t;$('sd').textContent=d;$('sr').hidden=!l;$('sr').innerHTML=N.map(k=>`<i class="${k>l?'':claim?'claim':'on'}"></i>`).join('');$('sl').textContent='Technology readiness: '+by;$('sq').textContent=q;$('sx').textContent=also;$('sb').textContent=`Request the ${n} report`;$('sb').href='https://app.pronoia.capital/?report='+n.toLowerCase()};
-const wire=(box,f)=>{box.addEventListener('click',e=>{const b=e.target.closest('button');if(b)f(+b.dataset.i)});f(0)};
-wire($('dims'),dim);wire($('list'),sec);
-// Inside the pronoia.capital frame, outside links open in the whole window
-document.querySelectorAll('a[href^="http"]').forEach(a=>a.target='_top');
-}
-</script>
+<script src="assets/site.js"></script>
 </body>
 </html>
