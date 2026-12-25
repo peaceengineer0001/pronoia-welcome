@@ -24,7 +24,7 @@ const N=[1,2,3,4,5,6,7,8,9],strip=(id,v)=>$(id).innerHTML=N.map(n=>`<i class="${
 const dimRows=D.map((d,i)=>`<button type="button" data-i="${i}" aria-pressed="false">${d[0]}<span><i style="width:${d[1]*10}%"></i></span><em>${d[1]}</em></button>`).join('');
 const press=(box,i)=>[...box.children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
 const dim=i=>{press($('dims'),i);$('dt').textContent=D[i][0];$('dq').textContent=D[i][2];$('dg').textContent=D[i][3]};
-const sec=i=>{press($('list'),i);$('sn').textContent=S[i][0];$('sp').style.backgroundImage=`url(assets/img/${S[i][1]}.jpg)`;const [n,,t,d,l,by,q,also,claim]=S[i];$('st').textContent=t;$('sd').textContent=d;$('sr').hidden=!l;$('sr').innerHTML=N.map(k=>`<i class="${k>l?'':claim?'claim':'on'}"></i>`).join('');$('sl').textContent='Technology readiness: '+by;$('sq').textContent=q;$('sx').textContent=also;$('sb').textContent=`Request the ${n} report`;$('sb').href='https://app.pronoia.capital/?report='+n.toLowerCase()};
+const sec=i=>{press($('list'),i);$('sn').textContent=S[i][0];$('sp').style.backgroundImage=`url(assets/img/${S[i][1]}.jpg)`;const [n,,t,d,l,by,q,also,claim]=S[i];$('st').textContent=t;$('sd').textContent=d;$('sr').hidden=!l;$('sr').innerHTML=N.map(k=>`<i class="${k>l?'':claim?'claim':'on'}"></i>`).join('');$('sl').textContent='Technology readiness: '+by;$('sq').textContent=q;$('sx').textContent=also;$('sb').textContent=`Request the ${n} report`;$('sb').href='https://app.pronoia.capital/enquire?report='+n.toLowerCase()};
 const wire=(box,f)=>{box.addEventListener('click',e=>{const b=e.target.closest('button');if(b)f(+b.dataset.i)});f(0)};
 if($('dims')){strip('trl',6);strip('brl',4);$('dims').innerHTML=dimRows;wire($('dims'),dim)}
 if($('list')){
