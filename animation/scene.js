@@ -4,7 +4,7 @@ const Q=new URLSearchParams(location.search),S=Q.get('s')||'home',W=+Q.get('w')|
 const LEN=window.LEN={home:24,reports:24,philosophy:16,readiness:12,realms:24,clients:20,opportunities:20}[S],TAU=Math.PI*2;
 const GOLD=new T.Color('#f5b942'),MINT=new T.Color('#7ff0cf'),PALE=new T.Color('#dff3ec'),GREY=new T.Color('#8a9c98');
 const REALMS=['Energy','Water','Food','Health','Shelter','Waste','Education','Communication','Transportation','Manufacturing','Economics','Governance'];
-const PICS=['earth_night','ocean_sunrise','tomatoes','glasshouses','shelter','salt_flakes','greenhouse','mesh','ocean_sunrise','container','coin','mandala'];
+const PICS=['earth_night','ocean_sunrise','tomatoes','glasshouses','shelter','salt_flakes','greenhouse','mesh','ocean_sunrise','fibre','index','mandala'];
 const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setPixelRatio(1);R.setSize(W,H);document.body.append(R.domElement);
 const sc=new T.Scene(),cam=new T.PerspectiveCamera(32,W/H,.1,200);
 let seed=11;const rnd=()=>(seed=seed*16807%2147483647,(seed-1)/2147483646);
