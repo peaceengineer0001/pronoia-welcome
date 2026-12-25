@@ -1,7 +1,7 @@
 // Pronoia Capital Intelligence hero scenes. Serve the repository root, open animation/scene.html?s=home in headless Chromium, and step window.frame(t) at 30 fps up to window.LEN seconds.
 import * as T from 'three';
 const Q=new URLSearchParams(location.search),S=Q.get('s')||'home',W=+Q.get('w')||1920,H=+Q.get('h')||1080;
-const LEN=window.LEN={home:24,reports:24,philosophy:16,readiness:12,realms:24,clients:20}[S],TAU=Math.PI*2;
+const LEN=window.LEN={home:24,reports:24,philosophy:16,readiness:12,realms:24,clients:20,opportunities:20}[S],TAU=Math.PI*2;
 const GOLD=new T.Color('#f5b942'),MINT=new T.Color('#7ff0cf'),PALE=new T.Color('#dff3ec'),GREY=new T.Color('#8a9c98');
 const REALMS=['Energy','Water','Food','Health','Shelter','Waste','Education','Communication','Transportation','Manufacturing','Economics','Governance'];
 const PICS=['earth_night','ocean_sunrise','tomatoes','glasshouses','shelter','salt_flakes','greenhouse','mesh','ocean_sunrise','container','coin','mandala'];
@@ -82,6 +82,19 @@ if(S==='realms'){
  const core=new T.Mesh(new T.IcosahedronGeometry(1.05,3),new T.MeshBasicMaterial({color:PALE,wireframe:true,transparent:true,opacity:.35}));sc.add(core,glow(MINT,5.5,.5),glow(PALE,2,.7));
  const D=Array.from({length:1300},()=>({s:rnd()-.5,h:rnd()}));const c=cloud(1300,6,.006,.085,(i,u,o)=>{const d=D[i],n=i%12,out=i%2,f=out?u:1-u,b=n/12*TAU+(out?1:-1)*.22*Math.sin(f*Math.PI)+d.s*.1,r=1+3.4*f;o.p.set(Math.cos(b)*r,Math.sin(f*Math.PI)*(out?.9:-.6)*(.5+d.h),Math.sin(b)*r);o.c.copy(out?MINT:GOLD);o.a=.7*Math.sin(u*Math.PI)});g.add(c.o);
  draw=t=>{const k=t/LEN;g.rotation.y=k*TAU;core.rotation.set(k*TAU,-k*TAU,0);c.up(k*5);nodes.forEach(n=>{const z=Math.sin(n.a-k*TAU),v=sm(-1.1,.6,z);n.s.material.color.setScalar(.35+.65*v);n.l.material.opacity=.25+.75*v})};
+}
+if(S==='opportunities'){
+ place(16.5,2.2,-.1,.27);const g=new T.Group();sc.add(g);const NO=[17,4,26,9,21,13,30,6,23,11],LV=['743323334','875435634','743334544','643333444','644433444','643324333','633323443','544433443','554434333','553323334'],RR=4.5;
+ const files=NO.map((n,i)=>{const t=tex(cv(600,800,(x,w,h)=>{x.fillStyle='#0b4a43';x.fillRect(0,0,w,h);x.strokeStyle='#7ff0cf';x.lineWidth=6;x.strokeRect(3,3,w-6,h-6);x.fillStyle='#f5b942';x.font='500 30px "Space Grotesk"';x.fillText('Opportunity',46,86);x.fillStyle='#fff';x.font='300 150px Fraunces';x.fillText(String(n),40,232);x.fillStyle='#021413';x.fillRect(46,286,w-92,40);x.fillRect(46,344,(w-92)*.62,40)}));
+  const f=new T.Group(),a=i/NO.length*TAU,side=new T.MeshBasicMaterial({color:'#7ff0cf'}),face=new T.MeshBasicMaterial({map:t});f.add(new T.Mesh(new T.BoxGeometry(2.2,2.93,.07),[side,side,side,side,face,new T.MeshBasicMaterial({color:'#0a4a44'})]));
+  const bars=Array.from({length:9},(_,k)=>{const h=LV[i][k]*.15,face=new T.MeshBasicMaterial({color:GOLD}),edge=new T.MeshBasicMaterial({color:GOLD}),m=new T.Mesh(new T.BoxGeometry(.15,1,.22),[edge,edge,face,edge,face,edge]);m.position.set(-.84+k*.21,0,.15);f.add(m);return {m,h}});
+  const line=new T.Mesh(new T.BoxGeometry(2.3,.025,.3),new T.MeshBasicMaterial({color:PALE,transparent:true}));f.add(line);f.position.set(Math.sin(a)*RR,0,Math.cos(a)*RR);f.rotation.y=a;g.add(f);return {f,face,side,bars,line,a}});
+ const fl=ring(RR,.015,MINT,.6);fl.rotation.x=Math.PI/2;fl.position.y=-1.85;sc.add(fl);
+ const c=cloud(700,1,0,.045,(i,u,o)=>{const a=i*2.39996,r=1.5+(i%97)/97*5.5,y=mod(i*.618+u)*7;o.p.set(Math.cos(a)*r,y-3.5,Math.sin(a)*r);o.c.copy(i%3?MINT:GOLD);o.a=.45*Math.sin(y/7*Math.PI)});sc.add(c.o);
+ draw=t=>{const k=t/LEN;g.rotation.y=-k*TAU;c.up(k);files.forEach((q,i)=>{const p=mod(k+.62-i/NO.length),v=.3+.7*sm(-.5,.8,Math.cos(q.a-k*TAU));q.f.position.y=.12*Math.sin(TAU*(k*3+i/4));q.face.color.setScalar(v);q.side.color.copy(MINT).multiplyScalar(v);
+  // each file is scanned (bars are its levels in the nine business areas) as it comes round to the front, and its bars rise
+  const s=cl((p-.42)/.12);q.line.position.set(0,1.42-2.84*s,.12);q.line.material.opacity=s>0&&s<1?1:0;
+  q.bars.forEach((b,j)=>{const up=sm(.47+j*.008,.55+j*.008,p)*(1-sm(.95,.995,p)),h=.03+b.h*up;b.m.scale.y=h;b.m.position.y=-1.28+h/2;b.m.material[4].color.copy(GOLD).multiplyScalar(v);b.m.material[0].color.copy(GOLD).multiplyScalar(v*.45)})})};
 }
 if(S==='clients'){
  place(14.5,1.6,0);const g=new T.Group();g.rotation.z=.32;const sp=new T.Group();g.add(sp);sc.add(g);const RR=3.3,V=[],pins=[];
