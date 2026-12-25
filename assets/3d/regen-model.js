@@ -1,4 +1,4 @@
-// Procedural 3D model of the six autonomous VTOL Regenerators (concept, after the solutionaries.club renders)
+// Procedural 3D model of the six autonomous VTOL regenerators (concept)
 import * as THREE from 'three';
 
 export const TYPES = {
@@ -115,7 +115,7 @@ export function buildRegen(type) {
   // sensor eye + status lights
   const eye = new THREE.Mesh(new THREE.BoxGeometry(0.04, 0.1, 0.5), new THREE.MeshStandardMaterial({ color: 0x0a0f18, emissive: 0x5cc8ff, emissiveIntensity: 1.4 })); eye.position.set(-BW / 2 - 0.02, Y0 + BH / 2 + 0.2, 0); root.add(eye);
   for (let i = 0; i < 3; i++) { const l = new THREE.Mesh(new THREE.SphereGeometry(0.025, 8, 6), glowMat); l.position.set(BW / 2 + 0.03, Y0 + 0.35 + i * 0.08, -0.5); root.add(l); }
-  // top deck: EnergiCell core window + solar panel
+  // top deck: heat cell core window + solar panel
   const deck = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.5, 0.16, 8), mats.trim); deck.position.y = Y0 + BH + 0.1; root.add(deck);
   const core = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.2, 0.12, 24), new THREE.MeshStandardMaterial({ color: 0xffb3c6, emissive: 0xff6f91, emissiveIntensity: 2.4 })); core.position.y = Y0 + BH + 0.2; root.add(core); root.userData.core = core;
   const solar = new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.02, 0.5), new THREE.MeshStandardMaterial({ color: 0x14203a, metalness: .6, roughness: .2, emissive: 0x0a1630, emissiveIntensity: .4 })); solar.position.set(0.6, Y0 + BH + 0.015, 0); root.add(solar);
